@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahmad-mumtazz.github.io/Portfolio/sitemap.xml
