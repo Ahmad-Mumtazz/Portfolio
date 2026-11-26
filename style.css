@@ -88,7 +88,7 @@ h1 .t { color: var(--teal); }
 .quick a:hover { color: var(--teal-2); border-color: var(--teal-2); }
 .hero-photo img {
   width: 100%; height: auto; max-width: 340px; margin-left: auto;
-  aspect-ratio: 4 / 5; object-fit: cover; object-position: top;
+  aspect-ratio: 4 / 5; object-fit: cover; object-position: center 20%;
   border-radius: 24px; border: 1px solid var(--line);
   box-shadow: 0 30px 60px rgba(0, 0, 0, .45), 0 0 0 8px rgba(25, 195, 160, .07);
 }
